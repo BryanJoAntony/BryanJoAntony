@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Bryan Jo Antony
 
-<!--
-**BryanJoAntony/BryanJoAntony** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer focused on Python backend systems, AI applications, document intelligence, and workflow automation.
 
-Here are some ideas to get you started:
+## Current Role
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Software Developer at Marino Tech Services
+
+Working on AI-powered products including:
+
+- Resume Parser
+- SuperBuddy
+- Email Chatbot
+- Document Extractor
+- Workflow Automation Solutions
+
+## Core Technologies
+
+Python • Flask • SQL Server • MySQL • OpenAI API • Google Document AI • REST APIs • RAG • Embeddings • OCR • Docker • Redis
+
+## Featured Projects
+
+### Safe NL-to-SQL Analytics Assistant
+Production-style Flask backend that converts natural-language business questions into safe SQL SELECT queries using OpenAI while enforcing strict validation, schema controls, rate limiting, audit logging, testing, and Docker deployment.
+
+### AI Document QA Platform
+Backend platform for validating, scoring, auditing, and reporting AI/OCR-extracted JSON outputs using configurable rules, fuzzy matching, normalization, risk assessment, and automated QA workflows.
+
+## Current Interests
+
+- Backend Engineering
+- AI Applications
+- Document Intelligence
+- Retrieval-Augmented Generation (RAG)
+- Workflow Automation
+
+## Connect
+
+LinkedIn:
+https://www.linkedin.com/in/bryanjoantony/
