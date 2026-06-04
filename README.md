@@ -1,40 +1,21 @@
-# Hi, I'm Bryan Jo Antony
+# Bryan Jo Antony
 
-Software Developer focused on Python backend systems, AI applications, document intelligence, and workflow automation.
+Software Developer specializing in Python backend systems, AI applications, document intelligence, and workflow automation.
 
-## Current Role
-
-Software Developer at Marino Tech Services
-
-Working on AI-powered products including:
-
-- Resume Parser
-- SuperBuddy
-- Email Chatbot
-- Document Extractor
-- Workflow Automation Solutions
-
-## Core Technologies
-
-Python • Flask • SQL Server • MySQL • OpenAI API • Google Document AI • REST APIs • RAG • Embeddings • OCR • Docker • Redis
+Currently building AI-powered business solutions at Marino Tech Services, with experience spanning document extraction, resume parsing, RAG systems, support automation, and backend platform development.
 
 ## Featured Projects
 
 ### Safe NL-to-SQL Analytics Assistant
-Production-style Flask backend that converts natural-language business questions into safe SQL SELECT queries using OpenAI while enforcing strict validation, schema controls, rate limiting, audit logging, testing, and Docker deployment.
+Production-style Flask backend that safely converts natural-language business questions into SQL queries through validation, schema controls, audit logging, testing, and containerized deployment.
 
 ### AI Document QA Platform
-Backend platform for validating, scoring, auditing, and reporting AI/OCR-extracted JSON outputs using configurable rules, fuzzy matching, normalization, risk assessment, and automated QA workflows.
+Rule-driven validation platform for AI/OCR document extraction outputs featuring fuzzy matching, normalization, weighted scoring, risk assessment, batch validation, and audit reporting.
 
-## Current Interests
+## Technologies
 
-- Backend Engineering
-- AI Applications
-- Document Intelligence
-- Retrieval-Augmented Generation (RAG)
-- Workflow Automation
+Python • Flask • SQL Server • MySQL • OpenAI API • Google Document AI • Docker • Redis • REST APIs • RAG • Embeddings • OCR
 
-## Connect
+## Focus Areas
 
-LinkedIn:
-https://www.linkedin.com/in/bryanjoantony/
+Backend Engineering • AI Applications • Document Intelligence • Workflow Automation • Retrieval-Augmented Generation
